@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-ink text-slate-100 font-sans antialiased;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-accent-dim to-accent px-5 py-2.5 font-semibold text-ink font-semibold transition hover:opacity-90;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl border border-slate-600 bg-white/5 px-5 py-2.5 font-medium text-slate-200 transition hover:border-accent/50;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-700/50 bg-ink-light/80 p-6 backdrop-blur;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-600 bg-ink px-4 py-2.5 text-slate-100 outline-none focus:border-accent;
+}
+
+.label {
+  @apply mb-1.5 block text-sm font-medium text-slate-400;
+}
+
+.badge {
+  @apply inline-block rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-teal-300;
+}
