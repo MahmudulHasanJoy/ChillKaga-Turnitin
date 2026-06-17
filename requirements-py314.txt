@@ -1,0 +1,20 @@
+# Python 3.14 compatible dependencies (relaxed pins for wheels that support cp314)
+streamlit>=1.42
+nltk>=3.9
+spacy>=3.8.13
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+torch>=2.6
+transformers>=4.49
+PyMuPDF>=1.25
+pandas>=2.2
+altair>=5.5
+scikit-learn>=1.6
+numpy>=2.2
+fastapi>=0.100
+uvicorn>=0.22
+requests>=2.32
+sqlalchemy>=2.0
+python-jose[cryptography]>=3.3
+passlib[bcrypt]>=1.7
+python-multipart>=0.0.9
+email-validator>=2.0
